@@ -168,6 +168,45 @@ img { display: block; max-width: 100%; }
   .nav-link span { display: none; }
 }
 
+.nav-link.nav-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px 14px;
+}
+.nav-link.nav-button:hover {
+  color: var(--danger);
+  background: #fff2f3;
+}
+.nav-user {
+  margin-inline: 2px 4px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  color: #39445a;
+  background: #f4f6fb;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.auth-card {
+  display: grid;
+  gap: 20px;
+}
+.auth-card-copy {
+  max-width: 540px;
+}
+.auth-card-copy h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+.auth-card-copy p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.auth-actions {
+  justify-content: space-between;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
 }
